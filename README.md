@@ -1,73 +1,11 @@
-# Welcome to your Lovable project
+Project Title:
 
-## Project info
+THEDAL – A Multilingual Scholarship Matching Web Application
 
-**URL**: https://lovable.dev/projects/bd7c0f06-48b0-42a6-b1e8-ce3e7ec9a16f
+Description:
 
-## How can I edit this code?
+THEDAL is an exclusive web-based platform designed to bring together all government and private scholarships under one digital roof. It helps students easily find and apply for scholarships they are eligible for by analyzing their personal, academic, and financial details.
 
-There are several ways of editing your application.
+The system provides three types of logins — Student, Institution, and Admin — each with dedicated dashboards and functionalities. Students can create profiles, get personalized scholarship suggestions, and track their application status. Institutions can manage student data and monitor scholarship participation, while Admins can manage and publish scholarships across categories.
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/bd7c0f06-48b0-42a6-b1e8-ce3e7ec9a16f) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/bd7c0f06-48b0-42a6-b1e8-ce3e7ec9a16f) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+THEDAL also features a multilingual interface (English, Tamil, Hindi), an AI-powered chatbot for guidance, and an intuitive UI with responsive design, header/footer navigation, and smart filters for State, Central, and Private scholarships. By centralizing all opportunities in one accessible platform, THEDAL simplifies the entire scholarship process for both students and administrators.
